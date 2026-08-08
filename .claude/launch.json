@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "ng-sub-manager",
+      "runtimeExecutable": "/Users/rodrigotorrico/.nvm/versions/node/v22.23.2/bin/node",
+      "runtimeArgs": ["node_modules/@angular/cli/bin/ng.js", "serve"],
+      "port": 4200
+    }
+  ]
+}
